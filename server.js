@@ -5,7 +5,7 @@ const crypto = require("crypto");
 const {
     saveParcel,
     getParcel
-} = require("./memoryStore");
+} = require("./store");
 
 const app = express();
 
