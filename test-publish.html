@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Publish Test</title>
+</head>
+<body>
+
+<button id="publishButton">
+    Publish Test Parcel
+</button>
+
+<pre id="result"></pre>
+
+<script>
+
+document
+    .getElementById("publishButton")
+    .addEventListener("click", async function () {
+
+        const parcel = {
+            version: 1,
+            parcel: {
+                name: "Demo Parcel"
+            },
+            imagery: {
+                provider: "Test"
+            }
+        };
+
+        const response = await fetch(
+            "http://localhost:3000/publish",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(parcel)
+            }
+        );
+
+        const result = await response.json();
+
+        document.getElementById("result").textContent =
+            JSON.stringify(result, null, 4);
+
+    });
+
+</script>
+
+</body>
+</html>
