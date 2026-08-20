@@ -1,11 +1,7 @@
 const express = require("express");
 const cors = require("cors");
-const crypto = require("crypto");
 
-const {
-    saveParcel,
-    getParcel
-} = require("./store");
+const { saveParcel, getParcel } = require("./store");
 
 const app = express();
 
@@ -16,44 +12,49 @@ app.use(express.json());
 const PORT = process.env.PORT || 3000;
 
 app.get("/", function (request, response) {
-    response.send("LandQR Server Running");
+  response.send("LandQR Server Running");
 });
 
-app.post("/publish", function (request, response) {
-
+app.post("/publish", async function (request, response) {
+  try {
     const parcel = request.body;
 
-    const id = crypto.randomUUID();
-
-    saveParcel(id, parcel);
+    const id = await saveParcel(parcel);
 
     response.json({
-        id: id
+      id: id,
     });
+  } catch (error) {
+    console.error("Publish failed:", error);
 
+    response.status(500).json({
+      message: "Failed to publish parcel.",
+    });
+  }
 });
 
-app.get("/parcel/:id", function (request, response) {
-
-    const parcel = getParcel(
-        request.params.id
-    );
+app.get("/parcel/:id", async function (request, response) {
+  try {
+    const parcel = await getParcel(request.params.id);
 
     if (!parcel) {
+      response.status(404).json({
+        message: "Parcel not found.",
+      });
 
-        response.status(404).json({
-            message: "Parcel not found."
-        });
-
-        return;
+      return;
     }
 
     response.json(parcel);
+  } catch (error) {
+    console.error("Parcel fetch failed:", error);
 
+    response.status(500).json({
+      message: "Failed to retrieve parcel.",
+    });
+  }
 });
 
 app.listen(PORT, function () {
-    console.log(
-        `LandQR Server listening on http://localhost:${PORT}`
-    );
+  console.log(`LandQR Server listening on http://localhost:${PORT}`);
 });
