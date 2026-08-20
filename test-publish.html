@@ -17,13 +17,16 @@
 
           const parcel = await jsonResponse.json();
 
-          const response = await fetch("http://localhost:3000/publish", {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
+          const response = await fetch(
+            "https://landqr-api.onrender.com/publish",
+            {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify(parcel),
             },
-            body: JSON.stringify(parcel),
-          });
+          );
 
           const result = await response.json();
 

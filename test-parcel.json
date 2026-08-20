@@ -10,79 +10,171 @@
     "surveyCorners": [
       {
         "id": 1,
-        "vn2000": { "easting": 597451.55, "northing": 1355734.01 },
-        "wgs84": { "latitude": 12.257711417787668, "longitude": 109.14755192028943 }
+        "vn2000": {
+          "easting": 577318.83,
+          "northing": 1363445.37
+        },
+        "wgs84": {
+          "latitude": 12.327963385875101,
+          "longitude": 108.96269276604865
+        }
       },
       {
         "id": 2,
-        "vn2000": { "easting": 597484.16, "northing": 1355728.11 },
-        "wgs84": { "latitude": 12.25765710470107, "longitude": 109.147851462359 }
+        "vn2000": {
+          "easting": 577321,
+          "northing": 1363440.94
+        },
+        "wgs84": {
+          "latitude": 12.32792328764533,
+          "longitude": 108.9627126088099
+        }
       },
       {
         "id": 3,
-        "vn2000": { "easting": 597482.3, "northing": 1355722.81 },
-        "wgs84": { "latitude": 12.257609251873102, "longitude": 109.14783420478994 }
+        "vn2000": {
+          "easting": 577329.44,
+          "northing": 1363421.59
+        },
+        "wgs84": {
+          "latitude": 12.327748165671748,
+          "longitude": 108.9627897334344
+        }
       },
       {
         "id": 4,
-        "vn2000": { "easting": 597480.79, "northing": 1355719.03 },
-        "wgs84": { "latitude": 12.257575128391085, "longitude": 109.14782021060248 }
+        "vn2000": {
+          "easting": 577341.25,
+          "northing": 1363391.38
+        },
+        "wgs84": {
+          "latitude": 12.327474790977572,
+          "longitude": 108.96289757637395
+        }
       },
       {
         "id": 5,
-        "vn2000": { "easting": 597479.46, "northing": 1355715.5 },
-        "wgs84": { "latitude": 12.25754325934211, "longitude": 109.14780787846506 }
+        "vn2000": {
+          "easting": 577338.65,
+          "northing": 1363387.58
+        },
+        "wgs84": {
+          "latitude": 12.327440502337943,
+          "longitude": 108.96287357924957
+        }
       },
       {
         "id": 6,
-        "vn2000": { "easting": 597478.61, "northing": 1355712.84 },
-        "wgs84": { "latitude": 12.257519240126255, "longitude": 109.14779998467142 }
+        "vn2000": {
+          "easting": 577336.22,
+          "northing": 1363386.78
+        },
+        "wgs84": {
+          "latitude": 12.32743332888724,
+          "longitude": 108.96285121837705
+        }
       },
       {
         "id": 7,
-        "vn2000": { "easting": 597461.49, "northing": 1355714.72 },
-        "wgs84": { "latitude": 12.257536749035216, "longitude": 109.14764269024832 }
+        "vn2000": {
+          "easting": 577322.28,
+          "northing": 1363382.16
+        },
+        "wgs84": {
+          "latitude": 12.327391899933257,
+          "longitude": 108.96272294169717
+        }
       },
       {
         "id": 8,
-        "vn2000": { "easting": 597446.58, "northing": 1355716.36 },
-        "wgs84": { "latitude": 12.25755202195615, "longitude": 109.14750570083118 }
+        "vn2000": {
+          "easting": 577314.99,
+          "northing": 1363395.05
+        },
+        "wgs84": {
+          "latitude": 12.327508597441824,
+          "longitude": 108.96265623244562
+        }
       },
       {
         "id": 9,
-        "vn2000": { "easting": 597451.55, "northing": 1355734.01 },
-        "wgs84": { "latitude": 12.257711417787668, "longitude": 109.14755192028943 }
+        "vn2000": {
+          "easting": 577298.42,
+          "northing": 1363424.34
+        },
+        "wgs84": {
+          "latitude": 12.327773769735831,
+          "longitude": 108.96250460344882
+        }
+      },
+      {
+        "id": 10,
+        "vn2000": {
+          "easting": 577314.25,
+          "northing": 1363440.66
+        },
+        "wgs84": {
+          "latitude": 12.327920918577234,
+          "longitude": 108.96265054259743
+        }
+      },
+      {
+        "id": 11,
+        "vn2000": {
+          "easting": 577318.83,
+          "northing": 1363445.37
+        },
+        "wgs84": {
+          "latitude": 12.327963385875101,
+          "longitude": 108.96269276604865
+        }
       }
     ]
   },
   "imagery": null,
   "document": {
-    "metadata": "2: Số thứ tự thửa đất :536 Tờ bản đồ số: 64 (tờ bản đồ số 22, xã Vĩnh Thạnh cũ )\nThuộc bộ bản đồ địa chính phường Tây Nha Trang, tỉnh Khánh Hòa\n3: Diện tích :556,5 m²\n4: Mục đích sử dụng đất: ONT+CLN",
+    "metadata": "2: Số thứ tự thửa đất :206 Tờ bản đồ số: 13 ( tờ bản đồ số 13, xã Diên Xuân cũ )\nThuộc bộ bản đồ địa chính xã Diên Lâm, tỉnh Khánh Hòa\n\n3: Diện tích : 1343,0 m²\n4: Mục đích sử dụng đất: CLN",
     "planning": {
       "title": "Thông tin qui hoạch",
       "paragraphs": [
         {
-          "reference": "*) Theo QÐ số 259/QĐ - TTg ngày 31/03/2024 của Thủ Tướng Chính Phủ V/v Phê duyệt Đồ án Điều chỉnh Quy hoạch chung thành phố Nha Trang, tỉnh Khánh Hoà đến năm 2040",
-          "text": "Toàn bộ thửa đất thuộc quy hoạch đất khu dân cư nông thôn được đô thị hóa"
-        },
-        {
-          "reference": "*) Theo QÐ số 147/QĐ - UBND ngày 16/01/2025 của UBND tỉnh Khánh Hoà V/v Phê duyệt đồ án Điều chỉnh Quy hoạch phân khu tỷ lệ 1/2000 khu vực phía Tây, thành phố Nha Trang, tỉnh Khánh Hòa",
+          "reference": "*) Theo TB số 1603/QĐ - UBND ngày 10/11/2022 của UBND huyện Diên Khánh V/v Thông báo thu hồi đất thực hiện dự án thành phần đoạn Vân Phong - Nha Trang thuộc dự án xây dựng công trình đường bộ cao tốc Bắc Nam giai đoạn 2021-2025",
           "values": [
             {
-              "label": "Thửa đất có :",
-              "value": "531,1 m²",
-              "text": "đất thuộc QH đất nhóm nhà ở"
-            },
-            {
-              "label": "",
-              "value": "25,4 m²",
-              "text": "đất thuộc QH đất giao thông"
+              "label": "Thửa đất có:",
+              "value": "4,5 m²",
+              "text": "đất thuộc ranh thông báo thu hồi đất; phần còn lại nằm ngoài ranh quy hoạch"
             }
           ]
         },
         {
-          "reference": "*) Theo QÐ số 2978/QĐ - UBND ngày 31/10/2022 của UBND tỉnh Khánh Hoà V/v Phê duyệt Quy hoạch sử dụng đất đến năm 2030 và kế hoạch sử dụng đất năm đầu của quy hoạch sử dụng đất thành phố Nha Trang",
-          "text": "Toàn bộ thửa đất thuộc quy hoạch đất ở tại nông thôn ( khu vực chờ thực hiện theo quy hoạch phân khu và quy hoạch chi tiết xây dựng )"
+          "reference": "*) Theo QÐ số 2735/QĐ - UBND ngày 03/10/2022 của UBND tỉnh Khánh Hoà V/v Phê duyệt thiết kế cắm mốc lộ giới đường bộ Dự án thành phần đoạn Vân Phong - Nha Trang thuộc dự án xây dựng công trình đường bộ cao tốc Bắc Nam",
+          "values": [
+            {
+              "label": "Thửa đất có:",
+              "value": "102,5 m²",
+              "text": "đất thuộc ranh dự án; phần còn lại nằm ngoài ranh quy hoạch"
+            }
+          ]
+        },
+        {
+          "reference": "*) Theo QÐ số 1647/QĐ-UBND ngày 24/06/2024 của UBND tỉnh Khánh Hoà V/v Phê duyệt Đồ án Điều chỉnh Quy hoạch chung đô thị Diên Khánh đến năm 2040",
+          "text": "Toàn bộ thửa đất thuộc quy hoạch đất sản xuất nông nghiệp"
+        },
+        {
+          "reference": "*) Theo QÐ số 1564/QĐ - UBND ngày 10/06/2025 của UBND tỉnh Khánh Hoà V/v Phê duyệt Điều chỉnh Quy hoạch sử dụng đất đến năm 2030 và Kế hoạch sử dụng đất năm đầu của điều chính quy hoạch sử dụng đất huyện Diên Khánh",
+          "values": [
+            {
+              "label": "Thửa đất có :",
+              "value": "1013,1 m²",
+              "text": "đất thuộc QH đất trồng cây lâu năm"
+            },
+            {
+              "label": "",
+              "value": "329,9 m²",
+              "text": "đất thuộc QH đất giao thông"
+            }
+          ]
         }
       ]
     }
