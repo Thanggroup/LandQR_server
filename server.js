@@ -19,10 +19,18 @@ app.post("/publish", async function (request, response) {
   try {
     const parcel = request.body;
 
+    if (!parcel || typeof parcel !== "object") {
+      response.status(400).json({
+        message: "Invalid parcel JSON.",
+      });
+
+      return;
+    }
+
     const id = await saveParcel(parcel);
 
     response.json({
-      id: id,
+      id,
     });
   } catch (error) {
     console.error("Publish failed:", error);

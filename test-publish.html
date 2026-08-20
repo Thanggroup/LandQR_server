@@ -13,26 +13,9 @@
       document
         .getElementById("publishButton")
         .addEventListener("click", async function () {
-          const parcel = {
-            version: 1,
+          const jsonResponse = await fetch("./test-parcel.json");
 
-            parcel: {
-              name: "Demo Parcel",
-            },
-
-            imagery: {
-              provider: "Test",
-            },
-
-            document: {
-              metadata: "TEST METADATA",
-
-              planning: {
-                title: "Thông tin qui hoạch",
-                paragraphs: [],
-              },
-            },
-          };
+          const parcel = await jsonResponse.json();
 
           const response = await fetch("http://localhost:3000/publish", {
             method: "POST",

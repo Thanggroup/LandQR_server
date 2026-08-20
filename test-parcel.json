@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "viewer": {
+    "cesium": {
+      "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJkNmU0M2MwNy1jNWRhLTRmODItODlhZS1hOTA2YWQzOTNkNzUiLCJpZCI6NDU1MDk3LCJpc3MiOiJodHRwczovL2FwaS5jZXNpdW0uY29tIiwiYXVkIjoidW5kZWZpbmVkX2RlZmF1bHQiLCJpYXQiOjE3ODM3MzI0MzV9.d_cZCGaLrwwIakd9r-EUPSqQcnZhBx-IgZigRSHs4ls",
+      "parcelHeight": 0
+    }
+  },
+  "parcel": {
+    "surveyCorners": [
+      {
+        "id": 1,
+        "vn2000": { "easting": 597451.55, "northing": 1355734.01 },
+        "wgs84": { "latitude": 12.257711417787668, "longitude": 109.14755192028943 }
+      },
+      {
+        "id": 2,
+        "vn2000": { "easting": 597484.16, "northing": 1355728.11 },
+        "wgs84": { "latitude": 12.25765710470107, "longitude": 109.147851462359 }
+      },
+      {
+        "id": 3,
+        "vn2000": { "easting": 597482.3, "northing": 1355722.81 },
+        "wgs84": { "latitude": 12.257609251873102, "longitude": 109.14783420478994 }
+      },
+      {
+        "id": 4,
+        "vn2000": { "easting": 597480.79, "northing": 1355719.03 },
+        "wgs84": { "latitude": 12.257575128391085, "longitude": 109.14782021060248 }
+      },
+      {
+        "id": 5,
+        "vn2000": { "easting": 597479.46, "northing": 1355715.5 },
+        "wgs84": { "latitude": 12.25754325934211, "longitude": 109.14780787846506 }
+      },
+      {
+        "id": 6,
+        "vn2000": { "easting": 597478.61, "northing": 1355712.84 },
+        "wgs84": { "latitude": 12.257519240126255, "longitude": 109.14779998467142 }
+      },
+      {
+        "id": 7,
+        "vn2000": { "easting": 597461.49, "northing": 1355714.72 },
+        "wgs84": { "latitude": 12.257536749035216, "longitude": 109.14764269024832 }
+      },
+      {
+        "id": 8,
+        "vn2000": { "easting": 597446.58, "northing": 1355716.36 },
+        "wgs84": { "latitude": 12.25755202195615, "longitude": 109.14750570083118 }
+      },
+      {
+        "id": 9,
+        "vn2000": { "easting": 597451.55, "northing": 1355734.01 },
+        "wgs84": { "latitude": 12.257711417787668, "longitude": 109.14755192028943 }
+      }
+    ]
+  },
+  "imagery": null,
+  "document": {
+    "metadata": "2: Số thứ tự thửa đất :536 Tờ bản đồ số: 64 (tờ bản đồ số 22, xã Vĩnh Thạnh cũ )\nThuộc bộ bản đồ địa chính phường Tây Nha Trang, tỉnh Khánh Hòa\n3: Diện tích :556,5 m²\n4: Mục đích sử dụng đất: ONT+CLN",
+    "planning": {
+      "title": "Thông tin qui hoạch",
+      "paragraphs": [
+        {
+          "reference": "*) Theo QÐ số 259/QĐ - TTg ngày 31/03/2024 của Thủ Tướng Chính Phủ V/v Phê duyệt Đồ án Điều chỉnh Quy hoạch chung thành phố Nha Trang, tỉnh Khánh Hoà đến năm 2040",
+          "text": "Toàn bộ thửa đất thuộc quy hoạch đất khu dân cư nông thôn được đô thị hóa"
+        },
+        {
+          "reference": "*) Theo QÐ số 147/QĐ - UBND ngày 16/01/2025 của UBND tỉnh Khánh Hoà V/v Phê duyệt đồ án Điều chỉnh Quy hoạch phân khu tỷ lệ 1/2000 khu vực phía Tây, thành phố Nha Trang, tỉnh Khánh Hòa",
+          "values": [
+            {
+              "label": "Thửa đất có :",
+              "value": "531,1 m²",
+              "text": "đất thuộc QH đất nhóm nhà ở"
+            },
+            {
+              "label": "",
+              "value": "25,4 m²",
+              "text": "đất thuộc QH đất giao thông"
+            }
+          ]
+        },
+        {
+          "reference": "*) Theo QÐ số 2978/QĐ - UBND ngày 31/10/2022 của UBND tỉnh Khánh Hoà V/v Phê duyệt Quy hoạch sử dụng đất đến năm 2030 và kế hoạch sử dụng đất năm đầu của quy hoạch sử dụng đất thành phố Nha Trang",
+          "text": "Toàn bộ thửa đất thuộc quy hoạch đất ở tại nông thôn ( khu vực chờ thực hiện theo quy hoạch phân khu và quy hoạch chi tiết xây dựng )"
+        }
+      ]
+    }
+  }
+}
