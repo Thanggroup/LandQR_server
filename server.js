@@ -3,6 +3,8 @@ const cors = require("cors");
 
 const { saveParcel, getParcel } = require("./store");
 
+const { reconstructParcel } = require("./reconstructParcel");
+
 const app = express();
 
 app.use(cors());
@@ -53,7 +55,9 @@ app.get("/parcel/:id", async function (request, response) {
       return;
     }
 
-    response.json(parcel);
+    const viewerParcel = reconstructParcel(parcel);
+
+    response.json(viewerParcel);
   } catch (error) {
     console.error("Parcel fetch failed:", error);
 

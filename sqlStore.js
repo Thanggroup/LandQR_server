@@ -165,24 +165,81 @@ async function saveParcel(parcel) {
 async function getParcel(id) {
   const pool = await getPool();
 
-  const result = await pool.request().input("id", sql.UniqueIdentifier, id)
-    .query(`
-            SELECT
-                id,
-                version,
-                metadata,
-                source_json,
-                created_at,
-                updated_at
-            FROM Parcels
-            WHERE id = @id;
-        `);
+  const parcelRequest = pool.request();
 
-  if (result.recordset.length === 0) {
+  const parcelResult = await parcelRequest.input("id", sql.UniqueIdentifier, id)
+    .query(`
+      SELECT
+        id,
+        version,
+        metadata,
+        source_json,
+        created_at,
+        updated_at
+      FROM Parcels
+      WHERE id = @id;
+    `);
+
+  if (parcelResult.recordset.length === 0) {
     return null;
   }
 
-  return result.recordset[0];
+  const parcel = parcelResult.recordset[0];
+
+  const cornersResult = await pool
+    .request()
+    .input("parcel_id", sql.UniqueIdentifier, id).query(`
+      SELECT
+        corner_number,
+        vn2000_easting,
+        vn2000_northing,
+        wgs84_latitude,
+        wgs84_longitude
+      FROM SurveyCorners
+      WHERE parcel_id = @parcel_id
+      ORDER BY corner_number;
+    `);
+
+  const paragraphsResult = await pool
+    .request()
+    .input("parcel_id", sql.UniqueIdentifier, id).query(`
+      SELECT
+        id,
+        paragraph_order,
+        reference,
+        text
+      FROM PlanningParagraphs
+      WHERE parcel_id = @parcel_id
+      ORDER BY paragraph_order;
+    `);
+
+  const valuesResult = await pool
+    .request()
+    .input("parcel_id", sql.UniqueIdentifier, id).query(`
+      SELECT
+        pv.paragraph_id,
+        pv.value_order,
+        pv.label,
+        pv.value,
+        pv.text
+      FROM PlanningValues pv
+      INNER JOIN PlanningParagraphs pp
+        ON pv.paragraph_id = pp.id
+      WHERE pp.parcel_id = @parcel_id
+      ORDER BY
+        pp.paragraph_order,
+        pv.value_order;
+    `);
+
+  return {
+    ...parcel,
+
+    surveyCorners: cornersResult.recordset,
+
+    planningParagraphs: paragraphsResult.recordset,
+
+    planningValues: valuesResult.recordset,
+  };
 }
 
 module.exports = {
