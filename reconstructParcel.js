@@ -1,25 +1,22 @@
 const viewerConfig = require("./viewerConfig");
 
 function reconstructParcel(parcelData) {
-  const source = JSON.parse(parcelData.source_json);
+  const planning = parcelData.document?.planning ?? {};
 
-  const paragraphs = parcelData.planningParagraphs.map((paragraph) => {
+  const paragraphs = (planning.paragraphs ?? []).map((paragraph) => {
     const result = {
       reference: paragraph.reference,
     };
 
-    if (paragraph.text !== null) {
+    if (paragraph.text != null) {
       result.text = paragraph.text;
     }
 
-    const values = parcelData.planningValues
-      .filter((value) => value.paragraph_id === paragraph.id)
-      .sort((a, b) => a.value_order - b.value_order)
-      .map((value) => ({
-        label: value.label,
-        value: value.value,
-        text: value.text,
-      }));
+    const values = (paragraph.values ?? []).map((value) => ({
+      label: value.label,
+      value: value.value,
+      text: value.text,
+    }));
 
     if (values.length > 0) {
       result.values = values;
@@ -39,26 +36,16 @@ function reconstructParcel(parcelData) {
     },
 
     parcel: {
-      surveyCorners: parcelData.surveyCorners.map((corner) => ({
-        id: corner.corner_number,
-        vn2000: {
-          easting: corner.vn2000_easting,
-          northing: corner.vn2000_northing,
-        },
-        wgs84: {
-          latitude: corner.wgs84_latitude,
-          longitude: corner.wgs84_longitude,
-        },
-      })),
+      surveyCorners: parcelData.parcel?.surveyCorners ?? [],
     },
 
-    imagery: source.imagery ?? null,
+    imagery: parcelData.imagery ?? null,
 
     document: {
-      metadata: parcelData.metadata,
+      metadata: parcelData.document?.metadata,
 
       planning: {
-        title: source.document?.planning?.title ?? "Thông tin qui hoạch",
+        title: planning.title ?? "Thông tin qui hoạch",
 
         paragraphs,
       },

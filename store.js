@@ -1,1 +1,1 @@
-module.exports = require("./sqlStore");
+module.exports = require("./memoryStore");
